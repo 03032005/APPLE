@@ -1,0 +1,157 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif ;
+    box-sizing: border-box;
+
+}
+
+.caixa-roxa{
+    display: flex;
+    height: 50px;
+    justify-content: center;
+    align-items: center;
+    border-bottom: 1px solid #d3d3d3;
+
+}
+
+ul{
+    display: flex;
+    gap: 100px;
+    list-style: none;
+    margin-left: 50px;
+}
+
+.menu:hover{
+    cursor: pointer;
+    opacity: 0.8;
+}
+
+li{
+    font-size: 15px;
+    color: #626262;
+    font-weight: 400;
+
+}
+
+.logo{
+    height: 20px;
+    margin-right: 50px;
+
+
+
+}
+
+
+.iphone{
+    width: 350px;
+    height: auto;
+    margin-top: 100px;
+    z-index: 99;
+}
+
+.caixa-azul{
+    display: flex;
+    justify-content: space-between ;
+    align-items: center;
+    padding: 50px;
+    
+}
+
+.titulo-iphone{
+    font-size: 30px;
+}
+
+.titulo-secundario{
+    font-size: 40px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.paragrafo{
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.preco{
+    font-size: 20px;
+    color: #626262;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+
+.botao{
+    background-color: #0071e3;
+    border-radius: 20px;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.troca-cor{
+    width: 40px;
+    height: 40px;
+    border-radius: 50px;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+
+}
+
+.troca-cor:hover{
+    opacity: 0.8;
+}
+
+.azul{
+    
+    background-color: #81a5c4;
+}
+
+.amarelo{
+    
+    background-color: #f7da47;
+}
+
+.branco{
+    
+    background-color: #c1c1c1;
+
+}
+
+.preto{
+    
+    background-color: #272d33;
+
+}
+
+.vermelho{
+    
+    background-color: #b50012;
+}
+
+.roxo{
+    
+    background-color: #c175f3;
+
+}
+.escolha-cor{
+    margin-top: 30px;
+    margin-bottom: 15 ;
+    font-weight: 700;
+    font-size: 16px;  
+    color: #626262;
+}
+
+.circulo{
+    width: 100%;
+    height: 100%;
+    background: #81a5c4;
+    position: absolute;
+    top: 0;
+    left: 0;
+    clip-path: circle(700px at right 1000px);
+    z-index: -1;
+
+}
